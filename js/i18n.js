@@ -2,8 +2,14 @@
   "use strict";
 
   var STORAGE_KEY = "quipu-lang";
-  var SUPPORTED = ["en", "es"];
+  var SUPPORTED = ["en", "es", "ru"];
   var DEFAULT_LANG = "en";
+  /** Button ids and langSwitcher JSON key names */
+  var LANG_UI = [
+    { code: "en", btnId: "lang-en", short: "enShort", current: "enCurrent", aria: "enAria" },
+    { code: "es", btnId: "lang-es", short: "esShort", current: "esCurrent", aria: "esAria" },
+    { code: "ru", btnId: "lang-ru", short: "ruShort", current: "ruCurrent", aria: "ruAria" },
+  ];
 
   function getByPath(obj, path) {
     return path.split(".").reduce(function (acc, key) {
@@ -84,7 +90,10 @@
 
   function detectBrowserLang() {
     var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-    return nav.toLowerCase().indexOf("es") === 0 ? "es" : "en";
+    var low = nav.toLowerCase();
+    if (low.indexOf("es") === 0) return "es";
+    if (low.indexOf("ru") === 0) return "ru";
+    return "en";
   }
 
   function getStoredLang() {
@@ -180,23 +189,19 @@
   }
 
   function updateLangButtons(lang, dict) {
-    var enBtn = document.getElementById("lang-en");
-    var esBtn = document.getElementById("lang-es");
     var ls = dict.langSwitcher || {};
-    if (enBtn) {
-      enBtn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
-      enBtn.setAttribute(
+    LANG_UI.forEach(function (spec) {
+      var btn = document.getElementById(spec.btnId);
+      if (!btn) return;
+      var isCurrent = lang === spec.code;
+      btn.setAttribute("aria-pressed", isCurrent ? "true" : "false");
+      var currentLabel = ls[spec.current] || ls[spec.short];
+      var otherLabel = ls[spec.aria];
+      btn.setAttribute(
         "aria-label",
-        lang === "en" ? (ls.enCurrent || ls.enShort || "EN") : (ls.enAria || "English")
+        isCurrent ? (currentLabel || spec.code.toUpperCase()) : (otherLabel || spec.code)
       );
-    }
-    if (esBtn) {
-      esBtn.setAttribute("aria-pressed", lang === "es" ? "true" : "false");
-      esBtn.setAttribute(
-        "aria-label",
-        lang === "es" ? (ls.esCurrent || ls.esShort || "ES") : (ls.esAria || "Español")
-      );
-    }
+    });
   }
 
   /** Exposed for carousel live region / dots */
@@ -211,31 +216,24 @@
       );
       return;
     }
-    document.documentElement.lang = lang === "es" ? "es" : "en";
+    document.documentElement.lang = lang;
     setStoredLang(lang);
     applyDictionary(dict);
     updateLangButtons(lang, dict);
   }
 
   function bindLangSwitcher() {
-    var enBtn = document.getElementById("lang-en");
-    var esBtn = document.getElementById("lang-es");
-    if (enBtn) {
-      enBtn.addEventListener("click", function (e) {
+    LANG_UI.forEach(function (spec) {
+      var btn = document.getElementById(spec.btnId);
+      if (!btn) return;
+      var code = spec.code;
+      btn.addEventListener("click", function (e) {
         e.preventDefault();
-        setLang("en").catch(function (err) {
+        setLang(code).catch(function (err) {
           console.error("Quipu i18n:", err);
         });
       });
-    }
-    if (esBtn) {
-      esBtn.addEventListener("click", function (e) {
-        e.preventDefault();
-        setLang("es").catch(function (err) {
-          console.error("Quipu i18n:", err);
-        });
-      });
-    }
+    });
   }
 
   async function init() {
@@ -249,7 +247,7 @@
       );
       return;
     }
-    document.documentElement.lang = initial === "es" ? "es" : "en";
+    document.documentElement.lang = initial;
     setStoredLang(initial);
     applyDictionary(dict);
     updateLangButtons(initial, dict);

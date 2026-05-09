@@ -9,10 +9,13 @@
     "ariaLabel": "Choose language",
     "enAria": "Switch to English",
     "esAria": "Switch to Spanish",
+    "ruAria": "Switch to Russian",
     "enCurrent": "English — current",
     "esCurrent": "Spanish — current",
+    "ruCurrent": "Russian — current",
     "enShort": "EN",
-    "esShort": "ES"
+    "esShort": "ES",
+    "ruShort": "RU"
   },
   "nav": {
     "ariaLabel": "Main navigation",

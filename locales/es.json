@@ -9,10 +9,13 @@
     "ariaLabel": "Elegir idioma",
     "enAria": "Cambiar a inglés",
     "esAria": "Cambiar a español",
+    "ruAria": "Cambiar a ruso",
     "enCurrent": "Inglés — actual",
     "esCurrent": "Español — actual",
+    "ruCurrent": "Ruso — actual",
     "enShort": "EN",
-    "esShort": "ES"
+    "esShort": "ES",
+    "ruShort": "RU"
   },
   "nav": {
     "ariaLabel": "Navegación principal",

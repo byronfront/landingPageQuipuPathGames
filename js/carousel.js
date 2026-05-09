@@ -156,6 +156,12 @@
     if (inited) restartAutoplay();
   }
 
+  /** Si locale-ready se disparó antes de registrar el listener, __QUIPU_DICT__ ya existe. */
+  function bootIfLocaleAlreadyReady() {
+    if (inited) return;
+    if (getDict()) boot();
+  }
+
   document.addEventListener("quipu:locale-ready", function () {
     if (!inited) {
       boot();
@@ -163,4 +169,9 @@
       onLocaleUpdate();
     }
   });
+
+  queueMicrotask(bootIfLocaleAlreadyReady);
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", bootIfLocaleAlreadyReady);
+  }
 })();
