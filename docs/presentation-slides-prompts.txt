@@ -1,0 +1,75 @@
+================================================================================
+PROMPTS — DIAPOSITIVAS DE PRESENTACIÓN (video / deck)
+Quipu Path Games
+================================================================================
+Para Midjourney, DALL·E, Stable Diffusion, etc.
+
+IMPORTANTE — texto en la imagen
+--------------------------------------------------------------------------------
+El bloque [NEGATIVE UNIFIED] del archivo image-prompts-unified-style.txt incluye
+"text letters in image". Para ESTAS cuatro láminas con título, usa en su lugar
+[NEGATIVE SLIDE] (más abajo) para permitir tipografía corta y legible.
+
+Para el resto del estilo (luz, paleta, render): copia SIEMPRE después de cada
+[ESCENA] el bloque completo [MASTER STYLE LOCK] de image-prompts-unified-style.txt.
+
+Ratio recomendado: 16:9 (1920×1080 o 1280×720).
+
+================================================================================
+[NEGATIVE SLIDE] — usar en lugar de [NEGATIVE UNIFIED] en láminas 1–4
+================================================================================
+photorealistic skin pores, documentary photo, stock photo look, watermark, logo of real brands, GTA style, anime eyes, chibi, gore, weapons, war, human sacrifice imagery, religious ceremony, tribal stereotype caricature, feathered racist stereotype costume, messy cluttered room, bright daytime outdoor, desert orange grading, cyberpunk neon pink, steampunk brass, lowres, jpeg artifacts, duplicate faces, extra fingers, long paragraphs of text, blurry letters, misspelled words
+
+(Permite palabras cortas como títulos; evita párrafos ilegibles.)
+
+================================================================================
+1) NOMBRE DE LA EMPRESA — archivo sugerido: assets/slide-company-name.png
+================================================================================
+
+[ESCENA]
+Presentation title card 16:9, dark near-black blue gradient background #0A0B12 to #12141F. Center: elegant display typography spelling exactly "Quipu Path Games" in luminous violet #8B6DFF with soft blue outer glow #5B7CFF, subtle letter spacing, no other words. Behind the text: very faint abstract quipu-inspired line art and thin stepped-fret frame as decorative border only. Small subtitle line below in smaller clean sans caps: "INDIE GAMES & CULTURE" in muted blue-violet #9b95b0 (readable, not crowded). Cinematic empty space top and bottom for safe broadcast margins. Polished digital illustration, not a photo.
+
+[PEGAR: MASTER STYLE LOCK completo de image-prompts-unified-style.txt]
+[PEGAR: NEGATIVE SLIDE]
+
+================================================================================
+2) NOMBRE DEL JUEGO — archivo sugerido: assets/slide-game-title.png
+================================================================================
+
+[ESCENA]
+Presentation title card 16:9, same palette as studio brand. Main title in large stylized but READABLE English: "Ancient Horizons" (two words) with thin underline accent in blue #5B7CFF. Subtitle smaller, two lines max: "Chapter One" then "Explore & learn Pre-Hispanic cultures" in soft violet #8B6DFF. Background: sense of exploration — winding path through stylized terraced hills toward a distant abstract city silhouette, small explorer silhouette from behind (no face), faint constellation or star hints, stepped-fret ribbons and textile motifs as flat overlays, soft mist, educational discovery mood — not a battle scene, no real landmark names. Leave safe margins; text must be sharp and centered.
+
+Nota: si el título comercial final cambia, sustituye el título y el subtítulo en el
+prompt (misma estructura: nombre del juego + frase de exploración / conocimiento).
+
+[PEGAR: MASTER STYLE LOCK completo]
+[PEGAR: NEGATIVE SLIDE]
+
+================================================================================
+3) TEMÁTICA — archivo sugerido: assets/slide-theme.png
+================================================================================
+
+[ESCENA]
+Presentation slide 16:9 without long sentences: one short thematic headline in clear English, three words max: "Explore. Learn. Respect." in cool blue #5B7CFF, medium weight, centered upper third. Lower two thirds: peaceful stylized educational game scene — paths between stone terraces and a small plaza, tiny generic figures discovering textiles and pottery as simple color blocks, violet lanterns #8B6DFF, stepped-fret motifs on walls as flat graphics. Mood: Pre-Hispanic cultures as living knowledge — exploration and learning, non-violent, respectful, modern indie game art. No maps of real countries, no sacred ritual depiction.
+
+[PEGAR: MASTER STYLE LOCK completo]
+[PEGAR: NEGATIVE SLIDE]
+
+================================================================================
+4) CIERRE DEL VIDEO — archivo sugerido: assets/slide-closing.png
+================================================================================
+
+[ESCENA]
+Presentation closing card 16:9, dark elegant background matching site. Center: "Thank you" in warm but cool white #e8e6f2 with soft violet rim. Below: "Quipu Path Games" in accent violet #8B6DFF. One line URL style text in smaller muted text: "quipupath.games" (no https, simple domain look — if your real URL differs, edit this string in the prompt). Bottom tagline small caps: "Pre-Columbian stories. Careful facts." in #9b95b0. Decorative corner: minimal abstract quipu knot line + small gamepad diamond merged, line art only. Generous padding, broadcast safe zones.
+
+[PEGAR: MASTER STYLE LOCK completo]
+[PEGAR: NEGATIVE SLIDE]
+
+================================================================================
+NOTAS
+================================================================================
+- Si tu dominio real no es quipupath.games, cambia esa cadena en la lámina 4.
+- Título de juego provisional en docs: **Ancient Horizons** (exploración +
+  conocimiento prehispánico). Si cambia, actualiza lámina 2 y video-script-a2.txt.
+- Para máxima consistencia: genera primero slide-company-name.png y usa como
+  referencia de estilo para las otras tres.

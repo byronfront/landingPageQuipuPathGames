@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "title": "Quipu Path Games — Juegos independientes y cultura"
+  },
+  "skip": {
+    "main": "Ir al contenido principal"
+  },
+  "langSwitcher": {
+    "ariaLabel": "Elegir idioma",
+    "enAria": "Cambiar a inglés",
+    "esAria": "Cambiar a español",
+    "enCurrent": "Inglés — actual",
+    "esCurrent": "Español — actual",
+    "enShort": "EN",
+    "esShort": "ES"
+  },
+  "nav": {
+    "ariaLabel": "Navegación principal",
+    "about": "Sobre nosotros",
+    "mission": "Misión",
+    "team": "Equipo",
+    "daily": "Trabajo diario"
+  },
+  "hero": {
+    "h1": "Juegos sobre culturas precolombinas",
+    "lead": "Somos un pequeño estudio de videojuegos. Creamos aventuras sobre la vida en las Américas antes del contacto europeo. Las historias se mantienen claras y respetuosas. Usamos IA para borradores iniciales; nuestro equipo edita todo y contrasta los datos con historiadores y fuentes de museos.",
+    "ctaTeam": "Equipo",
+    "ctaMission": "Misión"
+  },
+  "carousel": {
+    "ariaLabel": "Arte y capturas del juego",
+    "ariaChooseSlide": "Elegir imagen",
+    "prev": "Imagen anterior",
+    "next": "Imagen siguiente",
+    "liveAnnouncement": "Imagen {{current}} de {{total}}. {{caption}}",
+    "dotAria": "Ir a la imagen {{n}} de {{total}}",
+    "captions": {
+      "keyArt": "Arte principal",
+      "terracedGate": "Puerta en terrazas",
+      "marketLane": "Calle del mercado",
+      "craftsCourtyard": "Patio de oficios",
+      "nightPlaza": "Plaza nocturna",
+      "cityOverlook": "Vista de la ciudad",
+      "archiveWalk": "Paseo de archivos"
+    },
+    "alts": {
+      "keyArt": "Arte principal nocturno: terrazas y formas de templo con luz azul y violeta, borde de cristal moderno y cintas geométricas flotantes",
+      "terracedGate": "Puerta en terrazas: avenida de piedra al atardecer hacia puerta en terrazas, faroles violeta, siluetas de gente en paz, grecas en muros",
+      "marketLane": "Calle del mercado: mercado con puestos de cerámica y textiles, luz azul fría, pancarta lineal tipo quipu",
+      "craftsCourtyard": "Patio de oficios: telar y taller de cerámica, silueta de mentor, murales geométricos, ambiente de aprendizaje tranquilo",
+      "nightPlaza": "Plaza nocturna: plaza abierta con fuente o estanque estilizado, luz de contorno violeta, silueta de templo lejana",
+      "cityOverlook": "Vista de la ciudad: vista elevada sobre la ciudad estilizada, cintas azul-violeta entre hitos, panorama sereno",
+      "archiveWalk": "Paseo de archivos: corredor cubierto con nichos de cerámica y textiles estilizados, faroles azules, pilares con greca, ambiente de estudio"
+    }
+  },
+  "about": {
+    "heading": "Sobre nosotros",
+    "focusTitle": "Enfoque",
+    "focusBody": "Nuestros títulos miran a incas, mayas y otras sociedades precolombinas a través de la vida cotidiana, el comercio y las artesanías, no solo guerras y fechas. Queremos que quien juegue entienda cómo vivía la gente.",
+    "aiTitle": "¿Por qué IA?",
+    "aiBody": "La IA nos ayuda a trabajar más rápido. Ayuda con ideas de arte, texto y revisiones de código. Siempre hay una persona que comprueba los datos. Nos importan la verdad y el respeto hacia cada cultura."
+  },
+  "mission": {
+    "heading": "Misión",
+    "items": [
+      "Un lenguaje que escuelas y familias puedan seguir.",
+      "Respeto por el arte sagrado y las tradiciones vivas.",
+      "Precios justos para socios educativos cuando publiquemos.",
+      "Pruebas de juego periódicas con docentes, museos y jugadores."
+    ]
+  },
+  "team": {
+    "heading": "Equipo principal",
+    "developer": {
+      "title": "Desarrollo",
+      "body": "Construye el juego en el ordenador. Escribe código para que funcione en móviles y PC.",
+      "imgAlt": "Desarrollador o desarrolladora en un escritorio con dos monitores de noche, código y nivel del juego en pantallas, mural con patrón precolombino al fondo"
+    },
+    "designer": {
+      "title": "Diseño",
+      "body": "Interfaz, personajes, fondos. Mantiene el aspecto azul-violeta igual en cada archivo.",
+      "imgAlt": "Escritorio de diseño con tableta, muestras de color en azul y violeta, arte conceptual y gráfico estilo quipu en la pared"
+    },
+    "animator": {
+      "title": "Animación",
+      "body": "Convierte el arte en movimiento: caminatas, interfaz y momentos de historia. Trabaja con la persona desarrolladora para que los clips funcionen bien en el juego.",
+      "imgAlt": "Puesto de animación con línea de tiempo y poses de personaje en monitores, gráfico de greca en la pared, luz de estudio azul-violeta"
+    },
+    "sound": {
+      "title": "Sonido",
+      "body": "Música, pasos, ambiente de mercado y sonidos de interfaz — equilibrados para móviles y PC, siempre al servicio de la lección.",
+      "imgAlt": "Escritorio de sonido con auriculares, monitores de estudio, sesión DAW en pantalla como difuminado suave, detalle lineal tipo quipu, luz azul-violeta"
+    },
+    "ai": {
+      "title": "Especialista en IA",
+      "body": "Opera las herramientas de IA, corrige salidas defectuosas y escribe notas breves de «cómo hacerlo» para el resto.",
+      "imgAlt": "Puesto de IA con grafo de nodos en monitores y panel holográfico, marco de greca escalonada, luz azul-violeta"
+    },
+    "manager": {
+      "title": "Gestión",
+      "body": "Planifica el calendario, habla con socios y ayuda a que todos sepan el siguiente paso.",
+      "imgAlt": "Rincón de planificación con pantalla tipo kanban, notas adhesivas, calendario, pancarta que mezcla cuadrícula y patrón escalonado"
+    }
+  },
+  "tasks": {
+    "heading": "Día típico",
+    "developer": {
+      "title": "Desarrollo",
+      "items": [
+        "Escribe y corrige código.",
+        "Prueba el juego en distintos dispositivos.",
+        "Trabaja con la persona de diseño y el animador o la animadora en movimiento e interfaz."
+      ]
+    },
+    "designer": {
+      "title": "Diseño",
+      "items": [
+        "Dibuja o actualiza arte y mapas.",
+        "Elige colores que encajan con nuestra guía de estilo.",
+        "Entrega archivos a la persona desarrolladora y al animador o la animadora."
+      ]
+    },
+    "animator": {
+      "title": "Animación",
+      "items": [
+        "Actualiza clips, tiempos y pruebas dentro del motor.",
+        "Mantiene el movimiento alineado con la guía de estilo.",
+        "Trabaja con la persona desarrolladora en límites técnicos."
+      ]
+    },
+    "sound": {
+      "title": "Sonido",
+      "items": [
+        "Edita música, ambiente y audio de interfaz.",
+        "Equilibra niveles para distintos dispositivos.",
+        "Acopla el sonido a la animación y al juego."
+      ]
+    },
+    "ai": {
+      "title": "Especialista en IA",
+      "items": [
+        "Usa herramientas de IA para borradores e ideas.",
+        "Comprueba datos con libros y expertos.",
+        "Escribe guías breves para el equipo."
+      ]
+    },
+    "manager": {
+      "title": "Gestión",
+      "items": [
+        "Actualiza la lista de tareas y el calendario.",
+        "Dirige reuniones cortas del equipo.",
+        "Escribe correos a escuelas y personas que prueban el juego."
+      ]
+    }
+  },
+  "cta": {
+    "heading": "En desarrollo",
+    "body": "Nuestro primer capítulo sigue el día de mercado en una ciudad de piedra. Publicaremos una demo en este sitio cuando esté lista."
+  },
+  "footer": {
+    "copyright": "© 2026 Quipu Path Games"
+  }
+}

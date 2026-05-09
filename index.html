@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Quipu Path Games — indie studio making respectful educational games about Pre-Columbian cultures." />
+  <title>Quipu Path Games — Indie Games &amp; Culture</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#top" data-i18n="skip.main">Skip to main content</a>
+  <div class="pattern-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top">Quipu Path Games</a>
+      <div class="header-tools">
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#mission" data-i18n="nav.mission">Mission</a>
+          <a href="#team" data-i18n="nav.team">Team</a>
+          <a href="#tasks" data-i18n="nav.daily">Daily work</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Choose language">
+          <button type="button" class="lang-btn" id="lang-en" aria-pressed="true" aria-label="English — current" data-i18n-ignore>
+            <span data-i18n="langSwitcher.enShort">EN</span>
+          </button>
+          <button type="button" class="lang-btn" id="lang-es" aria-pressed="false" aria-label="Switch to Spanish" data-i18n-ignore>
+            <span data-i18n="langSwitcher.esShort">ES</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <h1 data-i18n="hero.h1">Games about Pre-Columbian cultures</h1>
+        <p class="lead" data-i18n="hero.lead">
+          We are a small game studio. We build adventures about life in the Americas before European contact. The stories stay clear and respectful. We use AI for early drafts; our team edits everything and checks facts with historians and museum sources.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#team" data-i18n="hero.ctaTeam">Team</a>
+          <a class="btn btn-ghost" href="#mission" data-i18n="hero.ctaMission">Mission</a>
+        </div>
+
+        <div
+          class="hero-carousel"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Art and game screenshots"
+          data-autoplay-ms="5200"
+          tabindex="0"
+        >
+          <span class="visually-hidden" id="carousel-live" aria-live="polite"></span>
+          <div class="carousel-viewport">
+            <ol class="carousel-slides">
+              <li class="carousel-slide is-active" data-slide-key="keyArt" data-caption="Key art" aria-hidden="false">
+                <img
+                  src="assets/hero-home.png"
+                  alt="Key art: night terraces and temple shapes with blue and violet glow, modern glass edge and floating geometric ribbons"
+                  width="1200"
+                  height="675"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </li>
+              <li class="carousel-slide" data-slide-key="terracedGate" data-caption="Terraced gate" aria-hidden="true">
+                <img src="assets/game-scene-01.png" alt="" width="1200" height="675" loading="lazy" decoding="async" />
+              </li>
+              <li class="carousel-slide" data-slide-key="marketLane" data-caption="Market lane" aria-hidden="true">
+                <img src="assets/game-scene-02.png" alt="" width="1200" height="675" loading="lazy" decoding="async" />
+              </li>
+              <li class="carousel-slide" data-slide-key="craftsCourtyard" data-caption="Crafts courtyard" aria-hidden="true">
+                <img src="assets/game-scene-03.png" alt="" width="1200" height="675" loading="lazy" decoding="async" />
+              </li>
+              <li class="carousel-slide" data-slide-key="nightPlaza" data-caption="Night plaza" aria-hidden="true">
+                <img src="assets/game-scene-04.png" alt="" width="1200" height="675" loading="lazy" decoding="async" />
+              </li>
+              <li class="carousel-slide" data-slide-key="cityOverlook" data-caption="City overlook" aria-hidden="true">
+                <img src="assets/game-scene-05.png" alt="" width="1200" height="675" loading="lazy" decoding="async" />
+              </li>
+              <li class="carousel-slide" data-slide-key="archiveWalk" data-caption="Archive walk" aria-hidden="true">
+                <img src="assets/game-scene-06.png" alt="" width="1200" height="675" loading="lazy" decoding="async" />
+              </li>
+            </ol>
+          </div>
+          <div class="carousel-toolbar">
+            <button type="button" class="carousel-arrow carousel-prev" aria-label="Previous image">‹</button>
+            <p class="carousel-caption" id="carouselCaption">Key art</p>
+            <button type="button" class="carousel-arrow carousel-next" aria-label="Next image">›</button>
+          </div>
+          <div class="carousel-dots" role="group" aria-label="Choose slide"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2 data-i18n="about.heading">About us</h2>
+        <div class="two-col">
+          <div class="card">
+            <h3 data-i18n="about.focusTitle">Focus</h3>
+            <p data-i18n="about.focusBody">
+              Our titles look at Inca, Maya, and other Pre-Columbian societies through daily life, trade, and crafts—not only wars and dates. We want players to understand how people lived.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="about.aiTitle">Why AI?</h3>
+            <p data-i18n="about.aiBody">
+              AI helps us work faster. It helps with art ideas, text, and code checks. A real person always checks the facts. We care about truth and respect for each culture.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="section section-alt">
+      <div class="wrap">
+        <h2 data-i18n="mission.heading">Mission</h2>
+        <ul class="mission-list">
+          <li data-i18n="mission.items.0">Language that schools and families can follow.</li>
+          <li data-i18n="mission.items.1">Respect for sacred art and living traditions.</li>
+          <li data-i18n="mission.items.2">Fair pricing for education partners when we release.</li>
+          <li data-i18n="mission.items.3">Regular playtests with teachers, museums, and players.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="team" class="section">
+      <div class="wrap">
+        <h2 data-i18n="team.heading">Core team</h2>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-card-img">
+              <img src="assets/role-developer.png" alt="" width="400" height="300" loading="lazy" data-i18n="team.developer.imgAlt" />
+            </div>
+            <h3 data-i18n="team.developer.title">Developer</h3>
+            <p class="role-name">Wayra</p>
+            <p data-i18n="team.developer.body">Builds the game in the computer. Writes code so the game runs on phones and PCs.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card-img">
+              <img src="assets/role-designer.png" alt="" width="400" height="300" loading="lazy" data-i18n="team.designer.imgAlt" />
+            </div>
+            <h3 data-i18n="team.designer.title">Designer</h3>
+            <p class="role-name">Citlali</p>
+            <p data-i18n="team.designer.body">UI, characters, backgrounds. Keeps the blue-violet look the same in every file.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card-img">
+              <img src="assets/role-animator.png" alt="" width="400" height="300" loading="lazy" data-i18n="team.animator.imgAlt" />
+            </div>
+            <h3 data-i18n="team.animator.title">Animator</h3>
+            <p class="role-name">Muyu</p>
+            <p data-i18n="team.animator.body">Turns art into motion: walks, UI, and story beats. Works with the Developer so clips run smoothly in the game.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card-img">
+              <img src="assets/role-sound.png" alt="" width="400" height="300" loading="lazy" data-i18n="team.sound.imgAlt" />
+            </div>
+            <h3 data-i18n="team.sound.title">Sound designer</h3>
+            <p class="role-name">Taki</p>
+            <p data-i18n="team.sound.body">Music, footsteps, market ambience, and UI sounds — balanced for phones and PCs, always supporting the lesson.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card-img">
+              <img src="assets/role-ai-specialist.png" alt="" width="400" height="300" loading="lazy" data-i18n="team.ai.imgAlt" />
+            </div>
+            <h3 data-i18n="team.ai.title">AI specialist</h3>
+            <p class="role-name">Balam</p>
+            <p data-i18n="team.ai.body">Runs the AI tools, fixes bad outputs, writes short “how to” notes for the rest.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card-img">
+              <img src="assets/role-manager.png" alt="" width="400" height="300" loading="lazy" data-i18n="team.manager.imgAlt" />
+            </div>
+            <h3 data-i18n="team.manager.title">Manager</h3>
+            <p class="role-name">Kuntur</p>
+            <p data-i18n="team.manager.body">Plans the schedule, talks with partners, and helps everyone know the next step.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tasks" class="section section-alt">
+      <div class="wrap">
+        <h2 data-i18n="tasks.heading">Typical day</h2>
+        <div class="tasks-grid">
+          <div class="task-block">
+            <h3 data-i18n="tasks.developer.title">Developer</h3>
+            <ul>
+              <li data-i18n="tasks.developer.items.0">Writes and fixes code.</li>
+              <li data-i18n="tasks.developer.items.1">Tests the game on different devices.</li>
+              <li data-i18n="tasks.developer.items.2">Works with the designer and animator on movement and UI.</li>
+            </ul>
+          </div>
+          <div class="task-block">
+            <h3 data-i18n="tasks.designer.title">Designer</h3>
+            <ul>
+              <li data-i18n="tasks.designer.items.0">Draws or updates art and maps.</li>
+              <li data-i18n="tasks.designer.items.1">Chooses colors that fit our style guide.</li>
+              <li data-i18n="tasks.designer.items.2">Gives files to the developer and animator.</li>
+            </ul>
+          </div>
+          <div class="task-block">
+            <h3 data-i18n="tasks.animator.title">Animator</h3>
+            <ul>
+              <li data-i18n="tasks.animator.items.0">Updates clips, timing, and in-engine tests.</li>
+              <li data-i18n="tasks.animator.items.1">Keeps motion consistent with the style guide.</li>
+              <li data-i18n="tasks.animator.items.2">Works with the developer on technical limits.</li>
+            </ul>
+          </div>
+          <div class="task-block">
+            <h3 data-i18n="tasks.sound.title">Sound designer</h3>
+            <ul>
+              <li data-i18n="tasks.sound.items.0">Edits music, ambience, and UI audio.</li>
+              <li data-i18n="tasks.sound.items.1">Balances levels for different devices.</li>
+              <li data-i18n="tasks.sound.items.2">Matches sound to animation and gameplay.</li>
+            </ul>
+          </div>
+          <div class="task-block">
+            <h3 data-i18n="tasks.ai.title">AI specialist</h3>
+            <ul>
+              <li data-i18n="tasks.ai.items.0">Runs AI tools for drafts and ideas.</li>
+              <li data-i18n="tasks.ai.items.1">Checks facts with books and experts.</li>
+              <li data-i18n="tasks.ai.items.2">Writes short guides for the team.</li>
+            </ul>
+          </div>
+          <div class="task-block">
+            <h3 data-i18n="tasks.manager.title">Manager</h3>
+            <ul>
+              <li data-i18n="tasks.manager.items.0">Updates the task list and calendar.</li>
+              <li data-i18n="tasks.manager.items.1">Runs short team meetings.</li>
+              <li data-i18n="tasks.manager.items.2">Writes emails to schools and testers.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="wrap cta-inner">
+        <h2 data-i18n="cta.heading">Now in development</h2>
+        <p data-i18n="cta.body">
+          Our first chapter follows market day in a stone city. We will post a demo on this site when it is ready.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p data-i18n="footer.copyright">© 2026 Quipu Path Games</p>
+    </div>
+  </footer>
+
+  <script src="js/locales-bundle.js" defer></script>
+  <script src="js/i18n.js" defer data-quipu-i18n></script>
+  <script src="js/carousel.js" defer></script>
+</body>
+</html>

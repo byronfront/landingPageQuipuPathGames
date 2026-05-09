@@ -1,0 +1,204 @@
+================================================================================
+PROMPTS UNIFICADOS — Quipu Path Games
+================================================================================
+Instrucción: en tu herramienta (Midjourney, DALL·E, SD, etc.) usa SIEMPRE el mismo
+bloque [MASTER STYLE LOCK] + [NEGATIVE UNIFIED] en cada imagen. Solo cambia el
+bloque [ESCENA] de cada sección. Así todas comparten paleta, luz, render y mezcla
+moderno + precolombino abstracto.
+
+Idioma de los prompts: inglés (mejor consistencia en los modelos).
+
+================================================================================
+[MASTER STYLE LOCK] — copiar y pegar exactamente después de cada [ESCENA]
+================================================================================
+
+Unified art direction: single coherent series for one indie game studio website.
+Render style: polished digital illustration with soft 3D-shaded volumes (NOT photoreal photography, NOT gritty realism). Clean edges, subtle grain under 8%, smooth gradients. Modern tech meets abstract Pre-Columbian-inspired design: thin stepped-fret patterns (Andean/Mesoamerican geometry, NON-literal, no real temple replicas), textile-like diamond and zigzag motifs as flat graphic overlays, faint glyph-like abstract symbols as decorative UI shapes only — educational, respectful, stylized.
+
+Color palette (strict): background deep near-black blue #0A0B12 to #12141F gradient; primary magical glow cool blue #5B7CFF; secondary glow soft violet #8B6DFF; rim light blue-violet #A78BFA; highlights on metal/glass #C4B5FF; NO warm orange, NO neon green, NO saturated red, NO daylight white background.
+
+Lighting: dark environment, one soft key light from upper-left (cool blue), gentle violet bounce fill from screens and holograms, thin rim light on object edges; no harsh spotlight, no studio white backdrop.
+
+Atmosphere: quiet, magical, professional; "dark mode" product aesthetic; faint floating dust particles and soft bokeh orbs (very subtle).
+
+Modern elements (always present in role images): slim OLED monitors, matte black aluminum laptop, thin bezel displays, glass desk surface or dark wood with cool reflection, minimal cables, contemporary ergonomic chair silhouette optional.
+
+Pre-Columbian fusion (always present): geometric wall panel OR desk mat OR holographic overlay with stepped-fret border, abstract quipu-like cord pattern as LINE ART graphic (not a real artifact photo), stylized terraced silhouette in far background OR on a poster (flat graphic).
+
+People: optional; if shown, one person maximum, semi-stylized (illustration), no celebrity likeness, no clear readable face (back view, silhouette, or soft shadow on face), inclusive neutral clothing (dark simple shirt). Hands may appear on keyboard/tablet.
+
+Camera: 35mm lens feel, shallow depth of field, subject centered or rule-of-thirds; no fisheye, no extreme wide distortion.
+
+Output: ultra detailed, high resolution, consistent line weight on graphic motifs, same glow intensity across the series.
+
+================================================================================
+[NEGATIVE UNIFIED] — mismo bloque para TODAS las imágenes
+================================================================================
+
+photorealistic skin pores, documentary photo, stock photo look, watermark, text letters in image, logo of real brands, GTA style, anime eyes, chibi, gore, weapons, war, human sacrifice imagery, religious ceremony, tribal stereotype caricature, feathered racist stereotype costume, messy cluttered room, bright daytime outdoor, desert orange grading, cyberpunk neon pink, steampunk brass, lowres, jpeg artifacts, duplicate faces, extra fingers
+
+================================================================================
+1) HERO / INICIO — archivo: assets/hero-home.png — ratio 16:9
+================================================================================
+
+[ESCENA]
+Wide cinematic hero banner for a website. Night scene: abstract terraced hills and flat graphic temple silhouettes as distant shapes (stylized, not a real landmark). Foreground empty for possible title overlay. Subtle floating geometric ribbons with stepped-fret pattern and soft blue-violet bioluminescent glow. Thin modern glass railing in lower corner suggesting a futuristic observation deck merging with ancient forms. Mist layer, stars, faint aurora in blue and violet only.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+2) ROL: DEVELOPER — archivo: assets/role-developer.png — ratio 4:3
+================================================================================
+
+[ESCENA]
+Indie game developer workstation at night. Single slim laptop plus one vertical monitor showing blurred colorful game level blocks (no readable UI text). Code editor on main screen with syntax colors ONLY as soft blurs. Small matte mug, neat desk. Wall behind: large flat graphic mural combining thin stepped-fret lattice with a subtle wireframe landscape (modern + ancient fusion). One semi-stylized person from behind, hoodie, typing, face not visible.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+3) ROL: DESIGNER — archivo: assets/role-designer.png — ratio 4:3
+================================================================================
+
+[ESCENA]
+Digital artist desk: drawing tablet, stylus resting, Wacom-style device. Printed or digital mood board pinned: abstract Pre-Columbian-inspired patterns and simple character silhouettes in educational style. Physical color chips arranged in strict palette: deep blue #5B7CFF, violet #8B6DFF, dark indigo swatches. iMac-style thin monitor with stylized ancient plaza concept art (non-violent, cartoon-educational). Soft violet desk lamp. Background: dark wall with one glowing line-art quipu graphic merged with Bézier curve handles (modern design meets cord pattern).
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+4) ROL: AI SPECIALIST — archivo: assets/role-ai-specialist.png — ratio 4:3
+================================================================================
+
+[ESCENA]
+AI workflow station: dual slim monitors. Main screen: abstract node graph and soft particle field (no OpenAI/ChatGPT logo, no real trademarks). Second screen: side panel with stepped-fret frame around a "draft" image placeholder (blurred). Holographic-style floating panel above desk with gentle lattice grid AND small terraced iconography as flat icons. Hands on mechanical keyboard, sleeves dark and simple. Environment same dark blue-black as other shots; glow only blue/violet spectrum.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+5) ROL: MANAGER — archivo: assets/role-manager.png — ratio 4:3
+================================================================================
+
+[ESCENA]
+Small indie planning corner: dark wall-mounted screen or large monitor showing generic kanban columns (three columns, cards without readable words, only colored rectangles). Sticky notes in blue/violet pastel tones with NO text. Round table, one closed laptop, paper calendar with blank cells. Wall clock minimal modern. Decorative vertical banner: abstract geometric motif mixing calendar grid lines with Mesoamerican stepped pattern (flat graphic). Optional single silhouette figure standing pointing at board, face in shadow. Same lighting and palette as developer and designer shots.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+6) ROL: ANIMATOR — archivo: assets/role-animator.png — ratio 4:3
+================================================================================
+
+[ESCENA]
+Motion-design desk at night, same studio language as Developer and Designer. One slim monitor shows a simple animation timeline with colorful keyframe dots and short bars (no readable software names or UI text). Second monitor: stylized educational character in a neutral turnaround pose (non-violent, no clear face). Drawing tablet and stylus off to one side. Decorative motion arcs on the wall as flat graphic overlays only (not motion-blur photography). Wall panel: stepped-fret lattice merged with a small abstract twelve-frame “film strip” icon. Optional hands on keyboard; if a figure appears, back view or silhouette only, face not readable. Same dark blue-black environment; glow strictly blue/violet.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+7) ROL: SOUND DESIGNER — archivo: assets/role-sound.png — ratio 4:3
+================================================================================
+
+[ESCENA]
+Audio workstation at night: closed-back headphones on stand, compact studio monitors with soft cool-blue driver glow (no brand logos), USB microphone as simple silhouette. Main screen: DAW session as blurred colored blocks and waveforms only — no readable words or plugin names. Small notepad with hand-drawn waveform doodle. Wall treatment: flat acoustic-panel shapes as violet-blue geometry plus thin quipu-inspired LINE ART graphic (decorative). Desk neat, same glass or dark wood as other role shots. Optional hands adjusting a fader or typing; no clear face. Lighting matches Developer shot: soft key from upper-left, violet fill from screens.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+8) CARRUSEL — ESCENA 1 — archivo: assets/game-scene-01.png — ratio 16:9
+   Nombre en web / caption: Terraced gate (ES: Puerta en terrazas)
+================================================================================
+
+[ESCENA]
+First playable district, stylized educational game frame. Wide stone avenue at dusk toward a terraced district gate; clear player path. Top third darker for UI-safe title area. Violet lanterns, small non-violent crowd silhouettes as simple geometric shapes, stepped-fret decals on walls. Isometric or three-quarter view readable for schools; no weapons, no gore.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+9) CARRUSEL — ESCENA 2 — archivo: assets/game-scene-02.png — ratio 16:9
+   Nombre en web / caption: Market lane (ES: Calle del mercado)
+================================================================================
+
+[ESCENA]
+Busy market lane: stalls with pottery and textile blocks (abstract color shapes), traders as tiny stylized figures. Cool blue key light from upper-left; gentle violet bounce. Quipu-inspired LINE ART banner hanging as graphic only (not a real artifact). Clear readable layout for gameplay; peaceful commerce mood, no stereotypes.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+10) CARRUSEL — ESCENA 3 — archivo: assets/game-scene-03.png — ratio 16:9
+   Nombre en web / caption: Crafts courtyard (ES: Patio de oficios)
+================================================================================
+
+[ESCENA]
+Crafts courtyard: loom and ceramic workshop tables as simple respectful props. Mentor NPC as distant silhouette teaching (no readable face). Geometric murals with stepped patterns. Calm “learn by doing” lesson mood; tiny generic student figures optional in background.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+11) CARRUSEL — ESCENA 4 — archivo: assets/game-scene-04.png — ratio 16:9
+   Nombre en web / caption: Night plaza (ES: Plaza nocturna)
+================================================================================
+
+[ESCENA]
+Main plaza at night: more open space than previous shots. Central fountain or reflective pool (stylized, non-photoreal). Stronger violet rim light, distant temple silhouette as flat graphic only. Mood of quiet wonder before a story beat; still educational and non-violent.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+12) CARRUSEL — ESCENA 5 — archivo: assets/game-scene-05.png — ratio 16:9
+   Nombre en web / caption: City overlook (ES: Vista de la ciudad)
+================================================================================
+
+[ESCENA]
+“Chapter reward” vista: raised viewpoint over the stylized city. Abstract ribbons of blue-violet light suggesting connections between landmarks (graphic metaphor only, not literal magic spell). Peaceful, spacious composition with room for on-screen text in a real build. No weapons, no conflict imagery.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+13) CARRUSEL — ESCENA 6 — archivo: assets/game-scene-06.png — ratio 16:9
+   Nombre en web / caption: Archive walk (ES: Paseo de archivos)
+================================================================================
+
+[ESCENA]
+“Archive walk” interior-exterior hybrid for an educational game: a covered stone corridor or colonnade with repeating pillars decorated with thin stepped-fret stencils. Wall niches hold abstract ceramic vessels and folded textile shapes as simple color blocks (no readable labels or real artifacts). Cool blue lanterns along the path; soft violet bounce from polished floor. One distant scholar or guide as silhouette at the far end (no readable face). Mood: quiet study, museum-like discovery, safe for schools; isometric or three-quarter view with clear depth; no weapons, no conflict.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+14) OPCIONAL — ESCENA DEL JUEGO (plantilla genérica, slide extra) — ratio 16:9
+================================================================================
+
+[ESCENA]
+Stylized educational game frame: isometric low-poly plaza with market stalls, pottery shapes, textiles as simple color blocks. UI safe area at top third darker for title. Characters tiny and generic, no specific ethnicity mockery. Environment fusion: ancient stone platform edges drawn clean + subtle neon edge trim on UI (modern indie game). Night sky gradient #0A0B12 to #1A1530, lanterns glow #8B6DFF.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK completo]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+15) OPCIONAL — ICONO / MARCA (favicon o red social) — ratio 1:1
+================================================================================
+
+[ESCENA]
+Minimal square icon on solid near-black #0A0B12: single symbol combining abstract quipu knot line with a simplified gamepad diamond layout, line weight 2–3px feel, luminous violet #8B6DFF lines with soft blue outer glow #5B7CFF, flat graphic, centered, generous padding.
+
+[PEGAR AQUÍ: MASTER STYLE LOCK — BUT replace "People:" line with "no people"]
+[PEGAR AQUÍ: NEGATIVE UNIFIED completo]
+
+================================================================================
+NOTAS RÁPIDAS
+================================================================================
+- Si el modelo tiene "style reference" o "character reference", sube la primera
+  imagen buena (Hero) y pide "match style of reference" para el resto.
+- Repite en cada generación las mismas palabras clave del MASTER: "polished
+  digital illustration with soft 3D-shaded volumes" y los códigos hex.
+- Mantén ratio fijo por tipo: 16:9 para hero y escenas de carrusel (game-scene-01…06; rutas relativas a la raíz del sitio, carpeta `assets/`).
+  4:3 para tarjetas de rol (role-*.png), 1:1 para icono.
